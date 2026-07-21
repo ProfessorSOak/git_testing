@@ -5,7 +5,7 @@ def add(num1, num2):
 
 def subtract(num1, num2):
 
-    return num1 - num2
+    return num1 - num2-1
 
 if __name__ == '__main__':
 
